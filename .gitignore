@@ -1,0 +1,12 @@
+# macOS
+.DS_Store
+
+# Python cache/bytecode
+__pycache__/
+*.py[cod]
+
+# Local virtual environment
+django-env/
+
+# Local SQLite database
+db.sqlite3
